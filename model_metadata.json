@@ -1,0 +1,33 @@
+{
+  "model_version": "xgb-v1-1.0",
+  "algorithm": "xgboost",
+  "container_image_uri": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-xgboost:1.7-1",
+  "threshold": 0.5,
+  "hyperparameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "num_round": 100,
+    "max_depth": 5,
+    "eta": 0.2,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "scale_pos_weight": 1,
+    "seed": 42
+  },
+  "class_balancing": "random_oversampling_train_only (50/50)",
+  "training_instance_type": "ml.m4.xlarge",
+  "training_duration_sec": 221.6,
+  "model_size_kb": 68.0,
+  "feature_order": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "target_column": "Machine failure",
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "python_version": "3.10.20",
+  "note": "Model score is a raw XGBoost logistic output; not validated as a calibrated probability."
+}

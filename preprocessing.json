@@ -1,0 +1,37 @@
+{
+  "type_encoding": {
+    "L": 0,
+    "M": 1,
+    "H": 2
+  },
+  "scaling": null,
+  "class_balancing": "random_oversampling_train_only (50/50)",
+  "feature_order": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "units": {
+    "Type": "categorical (L, M, H)",
+    "Air temperature [K]": "Kelvin",
+    "Process temperature [K]": "Kelvin",
+    "Rotational speed [rpm]": "rpm",
+    "Torque [Nm]": "Nm",
+    "Tool wear [min]": "minutes"
+  },
+  "target": "Machine failure",
+  "excluded_columns": [
+    "UDI",
+    "Product ID",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "split_seed": 42,
+  "split_ratio": "70/15/15 stratified"
+}
