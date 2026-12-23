@@ -1,0 +1,3 @@
+Model,Accuracy,Precision_1,Recall_1,F1_1
+Majority-Class Baseline (TEST SET),0.966,0.0,0.0,0.0
+Deployed SageMaker xgb-v1-1.0 (TEST SET),0.9787,0.6667,0.7451,0.7037

@@ -1,0 +1,7 @@
+case,row_index,actual_label,predicted_class,model_score,latency_ms,model_version
+Valid_1,1529,0,0,7.1e-05,137.2,xgb-v1-1.0
+Valid_2,8572,0,0,9.1e-05,22.72,xgb-v1-1.0
+Valid_3,4330,0,0,0.000262,15.73,xgb-v1-1.0
+Valid_4,1391,1,1,0.998757,14.48,xgb-v1-1.0
+Valid_5,3829,1,1,0.946012,12.36,xgb-v1-1.0
+Valid_6,926,1,1,0.968988,16.01,xgb-v1-1.0

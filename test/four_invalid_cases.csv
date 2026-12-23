@@ -1,0 +1,5 @@
+Test,Expected,Actual
+Missing field (Torque removed),Rejected (client),Client validation error: missing required field 'Torque [Nm]'.
+Unsupported Type ('X'),Rejected (client),"Client validation error: unsupported Type 'X'. Allowed: ['L', 'M', 'H']."
+Non-numeric Torque ('abc'),Rejected (client),"Client validation error: field 'Torque [Nm]' must be numeric, got 'abc'."
+Non-finite Air temp (inf),Rejected (client),"Client validation error: field 'Air temperature [K]' must be finite (no NaN/Inf), got 'inf'."
