@@ -48,7 +48,15 @@ The workflow covers:
 - **Training Instance:** `ml.m4.xlarge` (managed SageMaker XGBoost container `xgboost:1.7-1`)
 - **Deployment Instance:** `ml.t2.medium` (small CPU real-time endpoint)
 - **S3 Bucket:** `<your-s3-bucket>` *(replaced with placeholder for public repository security)*
-- **Key Library Note:** Local evaluation required downgrading `xgboost` in the notebook kernel from `3.1+` to `1.7.6` (or `2.1.4`) to maintain binary format compatibility with the SageMaker `xgboost:1.7-1` training container.
+- **Python Version:** `3.10.20`
+- **Kernel:** `Python3`
+- **Key Libraries:** pandas==2.3.3
+ *numpy==1.26.4
+ *matplotlib==3.10.9
+ *scikit-learn==1.7.2
+ *xgboost==1.7.6
+ *boto3==1.45.2
+ *sagemaker==2.189.0
 
 ---
 
