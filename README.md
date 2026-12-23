@@ -108,6 +108,7 @@ Both XGBoost models were trained on AWS SageMaker using the balanced `train.csv`
 ├── it7207_capstone.ipynb           # End-to-end SageMaker workflow notebook
 ├── client.py                       # Standalone inference client with input validation
 ├── artifacts/
+│   ├── sample_inputs.json 
 │   ├── preprocessing.json          # Fixed encoding, feature order, balancing config
 │   ├── model_metadata.json         # Selected model version, hyperparameters, runtime
 │   ├── requirements.txt            # Pinned Python package versions
