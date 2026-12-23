@@ -168,3 +168,9 @@ Both XGBoost models were trained on AWS SageMaker using the balanced `train.csv`
 * **Synthetic Dataset:** AI4I 2020 models synthetic milling machine behavior; real-world deployment would require validation on actual plant telemetry and ongoing drift monitoring.
 * **Uncalibrated Scores:** The raw XGBoost logistic output is evaluated against a fixed `0.5` threshold and has not been validated as a calibrated probability.
 * **Single Controlled Tuning Step:** Only `max_depth` (`5` vs. `3`) was varied in this project; further tuning of learning rate, regularization, or the decision threshold could improve precision/recall trade-offs.
+
+## 10. Acknowledge code you adapted
+* **AWS SageMaker Python SDK & Boto3 Patterns:** Training, deployment (`Model.deploy`), and real-time inference invocation (`sagemaker-runtime.invoke_endpoint`) follow standard patterns from the official [Amazon SageMaker Python SDK](https://sagemaker.readthedocs.io/) and [AWS Boto3 documentation](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html) for the managed `sagemaker-xgboost:1.7-1` container.
+* **Preprocessing, Balancing & Evaluation:** Stratified splitting (`train_test_split`), random oversampling (`resample`), baseline modeling (`DummyClassifier`), and evaluation metrics/plotting (`confusion_matrix`, `ConfusionMatrixDisplay`, `f1_score`) use standard workflows from the [scikit-learn documentation](https://scikit-learn.org/stable/).
+* **XGBoost Scoring:** Local model loading and consistency checks (`xgb.Booster`, `xgb.DMatrix`) follow the official [XGBoost Python API documentation](https://xgboost.readthedocs.io/).
+**Note:** Generative AI has been used to improve the code used in this project and for debugging preposes. 
