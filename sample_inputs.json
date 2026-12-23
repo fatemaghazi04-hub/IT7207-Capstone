@@ -1,0 +1,55 @@
+{
+  "valid_example": {
+    "Type": "M",
+    "Air temperature [K]": 298.1,
+    "Process temperature [K]": 308.6,
+    "Rotational speed [rpm]": 1551,
+    "Torque [Nm]": 42.8,
+    "Tool wear [min]": 0
+  },
+  "invalid_examples": [
+    {
+      "description": "Missing required field (Torque [Nm])",
+      "input": {
+        "Type": "M",
+        "Air temperature [K]": 298.1,
+        "Process temperature [K]": 308.6,
+        "Rotational speed [rpm]": 1551,
+        "Tool wear [min]": 0
+      }
+    },
+    {
+      "description": "Unsupported Type ('X')",
+      "input": {
+        "Type": "X",
+        "Air temperature [K]": 298.1,
+        "Process temperature [K]": 308.6,
+        "Rotational speed [rpm]": 1551,
+        "Torque [Nm]": 42.8,
+        "Tool wear [min]": 0
+      }
+    },
+    {
+      "description": "Non-numeric Torque ('abc')",
+      "input": {
+        "Type": "M",
+        "Air temperature [K]": 298.1,
+        "Process temperature [K]": 308.6,
+        "Rotational speed [rpm]": 1551,
+        "Torque [Nm]": "abc",
+        "Tool wear [min]": 0
+      }
+    },
+    {
+      "description": "Non-finite value (Air temperature [K] = inf)",
+      "input": {
+        "Type": "M",
+        "Air temperature [K]": "inf",
+        "Process temperature [K]": 308.6,
+        "Rotational speed [rpm]": 1551,
+        "Torque [Nm]": 42.8,
+        "Tool wear [min]": 0
+      }
+    }
+  ]
+}
