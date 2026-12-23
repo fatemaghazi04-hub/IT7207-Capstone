@@ -1,0 +1,7 @@
+case,row_index,endpoint_score,local_score,abs_diff,endpoint_pred,local_pred,match
+Valid_1,1529,7.1e-05,7.1e-05,0.0,0,0,True
+Valid_2,8572,9.1e-05,9.1e-05,0.0,0,0,True
+Valid_3,4330,0.000262,0.000262,0.0,0,0,True
+Valid_4,1391,0.998757,0.998758,0.0,1,1,True
+Valid_5,3829,0.946012,0.946012,0.0,1,1,True
+Valid_6,926,0.968988,0.968988,0.0,1,1,True
