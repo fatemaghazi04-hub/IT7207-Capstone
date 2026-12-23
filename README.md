@@ -47,7 +47,7 @@ The workflow covers:
 - **Cloud Platform:** AWS SageMaker AI
 - **Training Instance:** `ml.m4.xlarge` (managed SageMaker XGBoost container `xgboost:1.7-1`)
 - **Deployment Instance:** `ml.t2.medium` (small CPU real-time endpoint)
-- **S3 Bucket:** `<your-s3-bucket>` *(replaced with placeholder for public repository security)*
+- **S3 Bucket:** `<your-s3-bucket>` 
 - **Python Version:** `3.10.20`
 - **Kernel:** `Python3`
 - **Key Libraries:** pandas==2.3.3, numpy==1.26.4, matplotlib==3.10.9, scikit-learn==1.7.2, xgboost==1.7.6, boto3==1.45.2, sagemaker==2.189.0
@@ -81,7 +81,7 @@ Both XGBoost models were trained on AWS SageMaker using the balanced `train.csv`
   - Summary metrics are saved in `artifacts/test_metrics_summary.csv` and visualized in `plots/plot4_confusion_matrix.png`.
   - *Note: Model scores are raw XGBoost logistic outputs and have not been validated as calibrated probabilities.*
 
-### Held-Out Test Metrics (Placeholder — Update from `artifacts/test_metrics_summary.csv`)
+### Held-Out Test Metrics
 
 | Metric | Value |
 | :--- | :---: |
