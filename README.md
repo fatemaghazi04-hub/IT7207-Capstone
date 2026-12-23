@@ -163,3 +163,8 @@ Both XGBoost models were trained on AWS SageMaker using the balanced `train.csv`
    ```
 
 ---
+## 9. Limitations
+
+* **Synthetic Dataset:** AI4I 2020 models synthetic milling machine behavior; real-world deployment would require validation on actual plant telemetry and ongoing drift monitoring.
+* **Uncalibrated Scores:** The raw XGBoost logistic output is evaluated against a fixed `0.5` threshold and has not been validated as a calibrated probability.
+* **Single Controlled Tuning Step:** Only `max_depth` (`5` vs. `3`) was varied in this project; further tuning of learning rate, regularization, or the decision threshold could improve precision/recall trade-offs.
