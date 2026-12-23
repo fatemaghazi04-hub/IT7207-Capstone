@@ -50,13 +50,14 @@ The workflow covers:
 - **S3 Bucket:** `<your-s3-bucket>` *(replaced with placeholder for public repository security)*
 - **Python Version:** `3.10.20`
 - **Kernel:** `Python3`
-- **Key Libraries:** pandas==2.3.3
- *numpy==1.26.4
- *matplotlib==3.10.9
- *scikit-learn==1.7.2
- *xgboost==1.7.6
- *boto3==1.45.2
- *sagemaker==2.189.0
+- **Key Libraries:**
+   *pandas==2.3.3
+   *numpy==1.26.4
+   *matplotlib==3.10.9
+   *scikit-learn==1.7.2
+   *xgboost==1.7.6
+   *boto3==1.45.2
+   *sagemaker==2.189.0
 
 ---
 
